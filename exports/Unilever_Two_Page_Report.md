@@ -4,7 +4,7 @@ Name: Miles Feacher
 Date: 2026-04-25
 Company: Unilever
 DT Initiative: Unilever and Google Cloud Partnership
-Repository: https://github.com/MilesFeacher/unilever-case-study-miles
+Repository: <https://github.com/MilesFeacher/unilever-case-study-miles>
 
 ## Case Study Quality
 This case centers on Sam Kini, Unilever's Chief Digital and Technology Officer, as she decides how to sequence Unilever's AI-enabled transformation. The core initiative is the five-year Google Cloud partnership, which is meant to build an AI-first digital backbone for marketing, commerce, and data integration.

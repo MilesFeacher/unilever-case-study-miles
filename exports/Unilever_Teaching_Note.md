@@ -84,7 +84,7 @@ In the role of Sam Kini, respond to each question in 2-3 sentences. Be specific;
 
 **Opening question:** "Before we dig into the case, turn to the person next to you: Why is sequencing *harder* than the decision to invest?"
 
-**Expected responses:** 
+**Expected responses:**
 - "Because you can't do everything at once"
 - "Because the first choice locks in organizational structure"
 - "Because speed and stability are in tension"
@@ -109,7 +109,7 @@ In the role of Sam Kini, respond to each question in 2-3 sentences. Be specific;
 - Establish: "Financially healthy but not cash-flush for massive experimentation"
 - Push back: "But if they have €5.9B FCF, why can't they just invest everywhere?"
 - Student should recognize: "Because scale matters—€5.9B is a lot, but it has to cover core operations, shareholder returns, and risky AI pilots simultaneously"
-- Board plan (draw): 
+- Board plan (draw):
   ```
   FINANCIAL REALITY
   Strong | Under Pressure
@@ -466,14 +466,14 @@ SPEED     ├──────────────────────�
 **Assignment:**
 
 > You are a management consultant advising Kini. Write a memo recommending one of the three sequencing paths.
-> 
+>
 > **Structure:**
 > - **Executive Summary (200 words):** Your recommendation and the core rationale in plain language
 > - **Context (400 words):** Why the decision matters, what risks Unilever faces, what Kini's constraints are
 > - **Your Choice and Why (600 words):** Lay out the case for your recommendation vs. the alternatives
 > - **What Success Looks Like (400 words):** Specific 12-month metric, top 3 centralized decisions, biggest risk you're accepting
 > - **The Decision Checkpoint (300 words):** What will you measure in Q2 2026 that will tell you if your choice was right or wrong? If the checkpoint reveals risk, what's your pivot plan?
-> 
+>
 > **Grading rubric:**
 > - Does the memo acknowledge legitimate counterarguments? (20 pts)
 > - Is the 12-month metric specific and defensible? (20 pts)
@@ -492,20 +492,20 @@ SPEED     ├──────────────────────�
 **Assignment:**
 
 > As a 4-person executive advisory team, prepare a recommendation for Kini.
-> 
+>
 > **Your team roles:**
 > - 1 person: Business unit leader (responsible for near-term revenue)
 > - 1 person: Chief Technology Officer (responsible for architecture)
 > - 1 person: Chief People/Organizational Officer (responsible for culture and talent)
 > - 1 person: CFO (responsible for capital allocation)
-> 
+>
 > **Presentation structure (15 minutes total):**
 > - **Opening (2 min):** State your recommendation
 > - **Business case (3 min):** What this choice enables commercially in 12 months
 > - **Technical feasibility (3 min):** Why this is achievable given Unilever's technical depth
 > - **Organizational design (3 min):** How you'll structure the work—who leads, who's distributed, what governance
 > - **Risk and checkpoint (4 min):** Your biggest bet, what could go wrong, what Q2 2026 checkpoint reveals
-> 
+>
 > **Q&A (10 minutes):** Be prepared for the board to push back on:
 > - Why this is faster/safer than the alternative paths
 > - How you'd handle it if your assumptions prove wrong in Q2 2026
@@ -531,11 +531,11 @@ SPEED     ├──────────────────────�
 > Kini is asking three different groups for input. For each scenario below, write a 5-7 minute briefing (750-1,000 words) from that perspective. You must recommend a different path for each scenario, and your recommendations must be defensible *from that perspective*.
 >
 > **Scenario A: You are presenting to the CFO** (focused on capital efficiency and board optics)
-> 
+>
 > **Scenario B: You are presenting to the business unit heads** (focused on near-term revenue and autonomy)
-> 
+>
 > **Scenario C: You are presenting to the technical leadership team** (focused on architectural quality and talent retention)
-> 
+>
 > For each scenario, name your recommended path, explain why it makes sense from that stakeholder's perspective, and acknowledge the biggest risk that stakeholder faces if you're wrong.
 
 **Grading rubric:**

@@ -69,7 +69,7 @@
 
 ### Main Case (Unilever_Case.pdf)
 - **Structure:** 9 sections telling Kini's decision journey
-- **Key sections:** 
+- **Key sections:**
   - Section 1: The Monday Morning Question (opens with financial pressure)
   - Section 2: Leadership credibility (Kini's transformation philosophy)
   - Sections 3-9: Strategic context, execution evidence, market pressure, decision pathways, tensions, commitment moment

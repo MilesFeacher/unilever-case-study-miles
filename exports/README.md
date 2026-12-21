@@ -69,7 +69,7 @@
 **Optional background.** Industry context, decision frameworks, glossary. Use if students need more scaffolding or this is for executives/non-MBAs.
 
 ### Unilever_Additional_Sources.pdf (10 pages)
-**Reference & exhibits.** 
+**Reference & exhibits.**
 - Bibliography: 15 sources (quality tiers noted)
 - Exhibit A: Core financial data, operational metrics
 - Exhibit B: Quotes organized by theme
@@ -137,4 +137,3 @@ For more context, see:
 **Export date:** April 21, 2026  
 **Package status:** ✅ Ready for classroom use or publication  
 **Questions?** See EXPORT_MANIFEST.md for detailed guidance
-

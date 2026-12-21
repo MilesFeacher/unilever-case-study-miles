@@ -13,7 +13,7 @@ This supplement was drafted with AI assistance and constrained by source-traceab
 - Source-grounding rule: factual anchors are drawn from cited financial, transcript, and official-source materials.
 - Framework limit: conceptual frameworks and glossary definitions are teaching aids, not stand-alone evidence of company facts.
 - Verification rule: claims without sufficient support are caveated or excluded.
-- Publication control: read this document with [case-study/01-Additional-Sources.md](01-Additional-Sources.md), [verification-debt.yaml](../verification-debt.yaml), and [case-study/04-Quality-Verification-Log.md](04-Quality-Verification-Log.md).
+- Publication control: read this document with [case-study/01-Additional-Sources.md](../case-study/01-Additional-Sources.md), [verification-debt.yaml](../verification-debt.yaml), and [case-study/04-Quality-Verification-Log.md](../case-study/04-Quality-Verification-Log.md).
 
 ---
 

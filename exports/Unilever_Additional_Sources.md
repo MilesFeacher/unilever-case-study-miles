@@ -17,7 +17,7 @@ This document was assembled with AI-assisted drafting and editorial support.
 
 - Source-grounding rule: entries are included only when traceable to repository artifacts or explicitly cited public URLs.
 - Verification rule: unresolved or partially supported claims are either caveated or excluded from publication claims.
-- Publication control: for final release, use this document together with [verification-debt.yaml](../verification-debt.yaml) and [case-study/04-Quality-Verification-Log.md](04-Quality-Verification-Log.md).
+- Publication control: for final release, use this document together with [verification-debt.yaml](../verification-debt.yaml) and [case-study/04-Quality-Verification-Log.md](../case-study/04-Quality-Verification-Log.md).
 - Metadata caveat: where publication dates cannot be recovered from local artifacts, those entries remain explicit metadata blockers until independently confirmed.
 
 ---
@@ -30,17 +30,17 @@ This document was assembled with AI-assisted drafting and editorial support.
 |---|---|---|---|---|---|
 | 1 | Unilever Annual Report and Accounts 2025 | 2025-11-21 | `sources/financial/unilever-annual-report-and-accounts-2025.pdf` | Annual report (T1) | Audited FY2025 financials, strategic report, leadership changes, and explicit Sketch Pro disclosure. |
 | 2 | Unilever Q4 and Full Year 2025 Results Transcript and Q&A | 2026-02-13 | `sources/financial/q4-2025-video-transcript.pdf` | Earnings transcript (T1) | Executive commentary on FY2025 performance, margins, cost program status, AI strategy language, and agentic shopping framing. |
-| 3 | Sam Kini interview (CIONET TV): Global CIO at Unilever | 2022-11-22 | https://www.youtube.com/watch?v=OdETG8ALFGo | Executive interview (T1 transcripted source) | Executive background, digital transformation philosophy, cloud and simplification context, and leadership style anchors. |
+| 3 | Sam Kini interview (CIONET TV): Global CIO at Unilever | 2022-11-22 | <https://www.youtube.com/watch?v=OdETG8ALFGo> | Executive interview (T1 transcripted source) | Executive background, digital transformation philosophy, cloud and simplification context, and leadership style anchors. |
 
 ### 1.2 Unilever Official News and Executive Perspective Sources
 
 | # | Source | Publication Date | URL | Type | Brief Description |
 |---|---|---|---|---|---|
-| 4 | Top takeaways from Unilever CEO's interview with JP Morgan | 2025-12-12 | https://www.unilever.com/news/news-search/2025/top-takeaways-from-unilever-ceos-interview-with-jp-morgan/ | Executive perspective (T1 web capture) | CEO strategy framing: growth, mix, margin, premiumization, and portfolio focus. |
-| 5 | How Unilever's marketing is connecting social to sales at speed | 2025-10-21 | https://www.unilever.com/news/news-search/2025/how-unilevers-marketing-is-connecting-social-to-sales-at-speed/ | Executive perspective (T1 web capture) | Pre-transition marketing model context and social-commerce operating approach. |
-| 6 | Marketing in a changing world: relevance as a growth engine | 2026-03-24 | https://www.unilever.com/news/news-search/2026/marketing-in-a-changing-world-relevance-as-a-growth-engine/ | Executive perspective (T1 web capture) | Leandro Barreto's "poetry and plumbing" framing and AI-enabled marketing operations. |
-| 7 | WEF recognises business impact of Unilever's supply chain tech investments | 2026-04-02 | https://www.unilever.com/news/news-search/2026/wef-recognises-business-impact-of-unilevers-supply-chain-tech-investments/ | News release (T1 web capture) | Lighthouse recognition and quantified operations outcomes (Hefei, Gandhidham, Pondicherry). |
-| 8 | How Unilever's science is shaping the future of consumer goods | 2026-04-02 | https://www.unilever.com/news/news-search/2026/how-unilevers-science-is-shaping-the-future-of-consumer-goods/ | Executive perspective (T1 web capture) | R&D AI capabilities, experimentation acceleration, and science-led innovation narrative. |
+| 4 | Top takeaways from Unilever CEO's interview with JP Morgan | 2025-12-12 | <https://www.unilever.com/news/news-search/2025/top-takeaways-from-unilever-ceos-interview-with-jp-morgan/> | Executive perspective (T1 web capture) | CEO strategy framing: growth, mix, margin, premiumization, and portfolio focus. |
+| 5 | How Unilever's marketing is connecting social to sales at speed | 2025-10-21 | <https://www.unilever.com/news/news-search/2025/how-unilevers-marketing-is-connecting-social-to-sales-at-speed/> | Executive perspective (T1 web capture) | Pre-transition marketing model context and social-commerce operating approach. |
+| 6 | Marketing in a changing world: relevance as a growth engine | 2026-03-24 | <https://www.unilever.com/news/news-search/2026/marketing-in-a-changing-world-relevance-as-a-growth-engine/> | Executive perspective (T1 web capture) | Leandro Barreto's "poetry and plumbing" framing and AI-enabled marketing operations. |
+| 7 | WEF recognises business impact of Unilever's supply chain tech investments | 2026-04-02 | <https://www.unilever.com/news/news-search/2026/wef-recognises-business-impact-of-unilevers-supply-chain-tech-investments/> | News release (T1 web capture) | Lighthouse recognition and quantified operations outcomes (Hefei, Gandhidham, Pondicherry). |
+| 8 | How Unilever's science is shaping the future of consumer goods | 2026-04-02 | <https://www.unilever.com/news/news-search/2026/how-unilevers-science-is-shaping-the-future-of-consumer-goods/> | Executive perspective (T1 web capture) | R&D AI capabilities, experimentation acceleration, and science-led innovation narrative. |
 
 ### 1.3 Industry / Analyst / Trade Press Sources
 
@@ -48,10 +48,10 @@ This document was assembled with AI-assisted drafting and editorial support.
 |---|---|---|---|---|---|
 | 9 | Unilever targets agentic AI with Google Cloud deal (CIO Dive) | 2026-02-17 | `sources/reports/Unilever targets agentic AI with Google Cloud deal _ CIO Dive.pdf` | Trade press (T1 PDF) | Frames partnership as AI-first and agentic-commerce oriented, with transformation implications. |
 | 10 | Unilever changes its brand discovery calculus with Google Cloud AI pact (Marketing Dive) | 2026-02-17 | `sources/reports/Unilever changes its brand discovery calculus with Google Cloud AI pact _ Marketing Dive.pdf` | Trade press (T1 PDF) | Five-year partnership framing; demand-generation and commerce implications. |
-| 11 | Google Cloud and Unilever Map the Future of AI-Powered Business (Cloud Wars) | 2026-02-23 | https://cloudwars.com/ai/google-cloud-and-unilever-map-the-future-of-ai-powered-business/; `sources/reports/Google Cloud and Unilever Map the Future of AI-Powered Business - Cloud Wars.pdf` | Analyst commentary (T1 PDF + URL) | Positions partnership around AI-first enterprise foundations and future shopping journeys. |
-| 12 | Unilever Taps Google's AI To Reinvent How We Shop Everyday Brands (Benzinga) | 2026-02-17 | https://www.benzinga.com/markets/large-cap/26/02/50644618/unilever-taps-googles-ai-to-reinvent-how-we-shop-everyday-brands; `sources/reports/Unilever Taps Google's AI To Reinvent How We Shop Everyday Brands.pdf` | Financial/trade media (T1 PDF + URL) | Summarizes partnership pillars and business implications. |
-| 13 | Google Cloud collab pioneers next-gen consumer goods tech (Unilever press release) | 2026-02-17 | https://www.unilever.com/news/press-and-media/press-releases/2026/google-cloud-partnership-pioneers-next-generation-of-consumer-goods-technologies/; `sources/reports/Google Cloud collab pioneers next-gen consumer goods tech _ Unilever.pdf` | Company coverage capture (T1 PDF + URL) | Partnership outcomes and AI/data strategy framing in consumer goods context. |
-| 14 | Unilever adjusts marketing to respond faster to consumer trends (MarketingTech) | 2026-03-25 | https://www.marketingtechnews.net/news/unilever-adjusts-marketing-to-respond-faster-to-consumer-trends/; `sources/reports/Unilever adjusts marketing to respond faster to consumer trends.pdf` | Industry article (T1 PDF + URL) | Marketing speed and responsiveness narrative. |
+| 11 | Google Cloud and Unilever Map the Future of AI-Powered Business (Cloud Wars) | 2026-02-23 | <https://cloudwars.com/ai/google-cloud-and-unilever-map-the-future-of-ai-powered-business/>; `sources/reports/Google Cloud and Unilever Map the Future of AI-Powered Business - Cloud Wars.pdf` | Analyst commentary (T1 PDF + URL) | Positions partnership around AI-first enterprise foundations and future shopping journeys. |
+| 12 | Unilever Taps Google's AI To Reinvent How We Shop Everyday Brands (Benzinga) | 2026-02-17 | <https://www.benzinga.com/markets/large-cap/26/02/50644618/unilever-taps-googles-ai-to-reinvent-how-we-shop-everyday-brands>; `sources/reports/Unilever Taps Google's AI To Reinvent How We Shop Everyday Brands.pdf` | Financial/trade media (T1 PDF + URL) | Summarizes partnership pillars and business implications. |
+| 13 | Google Cloud collab pioneers next-gen consumer goods tech (Unilever press release) | 2026-02-17 | <https://www.unilever.com/news/press-and-media/press-releases/2026/google-cloud-partnership-pioneers-next-generation-of-consumer-goods-technologies/>; `sources/reports/Google Cloud collab pioneers next-gen consumer goods tech _ Unilever.pdf` | Company coverage capture (T1 PDF + URL) | Partnership outcomes and AI/data strategy framing in consumer goods context. |
+| 14 | Unilever adjusts marketing to respond faster to consumer trends (MarketingTech) | 2026-03-25 | <https://www.marketingtechnews.net/news/unilever-adjusts-marketing-to-respond-faster-to-consumer-trends/>; `sources/reports/Unilever adjusts marketing to respond faster to consumer trends.pdf` | Industry article (T1 PDF + URL) | Marketing speed and responsiveness narrative. |
 | 15 | Unilever Customer Hub Page (Google Cloud) | Date not recoverable from local artifact in current toolchain | `sources/reports/Unilever Customer Hub Page  _ Google Cloud.pdf` | Vendor customer story (T1 PDF) | Partner platform and customer-value narrative for cloud/AI enablement; treat date precision as publication metadata blocker until canonical page/date is captured. |
 
 ### 1.4 Independent Third-Party Validation Sources
@@ -126,9 +126,9 @@ This document was assembled with AI-assisted drafting and editorial support.
 | Personal Care operating margin | 22.6% | Q4 transcript | `sources/financial/q4-2025-video-transcript.pdf` |
 | Home Care operating margin | 14.9% | Q4 transcript | `sources/financial/q4-2025-video-transcript.pdf` |
 | Cost/productivity program status | EUR 800 million program on track for 2026 completion | Q4 transcript | `sources/financial/q4-2025-video-transcript.pdf` |
-| Hefei logistics performance | 75% faster fulfillment; 24% lower logistics costs; 31,000+ orders/day; 400+ products | WEF/Unilever news | https://www.unilever.com/news/news-search/2026/wef-recognises-business-impact-of-unilevers-supply-chain-tech-investments/ |
-| Gandhidham sustainability impact | 17% lower on-site water use; 48% lower material waste; 90% Scope 1 and 2 emissions reduction | WEF/Unilever news | https://www.unilever.com/news/news-search/2026/wef-recognises-business-impact-of-unilevers-supply-chain-tech-investments/ |
-| Pondicherry productivity impact | 2x production speed; +25% volume; 3x variants | WEF/Unilever news | https://www.unilever.com/news/news-search/2026/wef-recognises-business-impact-of-unilevers-supply-chain-tech-investments/ |
+| Hefei logistics performance | 75% faster fulfillment; 24% lower logistics costs; 31,000+ orders/day; 400+ products | WEF/Unilever news | <https://www.unilever.com/news/news-search/2026/wef-recognises-business-impact-of-unilevers-supply-chain-tech-investments/> |
+| Gandhidham sustainability impact | 17% lower on-site water use; 48% lower material waste; 90% Scope 1 and 2 emissions reduction | WEF/Unilever news | <https://www.unilever.com/news/news-search/2026/wef-recognises-business-impact-of-unilevers-supply-chain-tech-investments/> |
+| Pondicherry productivity impact | 2x production speed; +25% volume; 3x variants | WEF/Unilever news | <https://www.unilever.com/news/news-search/2026/wef-recognises-business-impact-of-unilevers-supply-chain-tech-investments/> |
 
 ---
 
@@ -136,16 +136,16 @@ This document was assembled with AI-assisted drafting and editorial support.
 
 | Date | Event | Source |
 |---|---|---|
-| 2022-11-22 | Sam Kini interview establishes transformation philosophy, cloud simplification context, and change leadership stance. | https://www.youtube.com/watch?v=OdETG8ALFGo |
-| 2025-10-21 | Unilever publishes marketing operating model article associated with Esi Eggleston Bracey-era framing. | https://www.unilever.com/news/news-search/2025/how-unilevers-marketing-is-connecting-social-to-sales-at-speed/ |
+| 2022-11-22 | Sam Kini interview establishes transformation philosophy, cloud simplification context, and change leadership stance. | <https://www.youtube.com/watch?v=OdETG8ALFGo> |
+| 2025-10-21 | Unilever publishes marketing operating model article associated with Esi Eggleston Bracey-era framing. | <https://www.unilever.com/news/news-search/2025/how-unilevers-marketing-is-connecting-social-to-sales-at-speed/> |
 | 2025-11-21 | Annual Report 2025 published: FY2025 financial baseline and later-confirmed personnel updates. | `sources/financial/unilever-annual-report-and-accounts-2025.pdf` |
-| 2025-12-12 | CEO strategy priorities published via JP Morgan interview summary. | https://www.unilever.com/news/news-search/2025/top-takeaways-from-unilever-ceos-interview-with-jp-morgan/ |
+| 2025-12-12 | CEO strategy priorities published via JP Morgan interview summary. | <https://www.unilever.com/news/news-search/2025/top-takeaways-from-unilever-ceos-interview-with-jp-morgan/> |
 | 2025-12-31 | Esi Eggleston Bracey stands down from Chief Growth and Marketing Officer role (effective date). | `sources/financial/unilever-annual-report-and-accounts-2025.pdf` |
 | 2026-01-31 | Esi Eggleston Bracey leaves company; Leandro Barreto appointed CMO (Unilever and Beauty and Wellbeing). | `sources/financial/unilever-annual-report-and-accounts-2025.pdf` |
 | 2026-02-13 | Q4 and FY2025 earnings call: "fit for the AI Age" and agentic shopping strategy language; confirmed financials/margins. | `sources/financial/q4-2025-video-transcript.pdf` |
 | 2026-02-17 | Trade publications frame Google Cloud partnership as five-year, AI-first, and agentic-commerce oriented. | `sources/reports/Unilever targets agentic AI with Google Cloud deal _ CIO Dive.pdf`; `sources/reports/Unilever changes its brand discovery calculus with Google Cloud AI pact _ Marketing Dive.pdf` |
-| 2026-03-24 | Leandro Barreto public positioning on "poetry and plumbing" marketing model. | https://www.unilever.com/news/news-search/2026/marketing-in-a-changing-world-relevance-as-a-growth-engine/ |
-| 2026-04-02 | WEF-recognized Lighthouse outcomes published, providing quantified operations evidence. | https://www.unilever.com/news/news-search/2026/wef-recognises-business-impact-of-unilevers-supply-chain-tech-investments/ |
+| 2026-03-24 | Leandro Barreto public positioning on "poetry and plumbing" marketing model. | <https://www.unilever.com/news/news-search/2026/marketing-in-a-changing-world-relevance-as-a-growth-engine/> |
+| 2026-04-02 | WEF-recognized Lighthouse outcomes published, providing quantified operations evidence. | <https://www.unilever.com/news/news-search/2026/wef-recognises-business-impact-of-unilevers-supply-chain-tech-investments/> |
 
 ---
 

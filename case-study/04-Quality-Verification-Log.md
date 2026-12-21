@@ -62,15 +62,15 @@ Any claim lacking traceable support was either:
 - Initial state: marked as not found.
 - Correction: verified in annual report text and status updated to verified.
 
-2. CMO transition date originally inferred from publication windows.
+1. CMO transition date originally inferred from publication windows.
 - Initial state: inferred from article dates.
 - Correction: replaced with exact annual report personnel dates.
 
-3. CEO timing wording risk (late 2025/early 2026).
+1. CEO timing wording risk (late 2025/early 2026).
 - Initial state: phrasing risked date inaccuracy.
 - Correction: claim flagged; exact appointment date left unresolved pending explicit appointment source.
 
-4. Agentic shopping language overstretch risk.
+1. Agentic shopping language overstretch risk.
 - Initial state: could be read as broad deployment proof.
 - Correction: reframed as strategy direction, not confirmed enterprise-wide execution.
 

@@ -1,6 +1,6 @@
 # Computer Weekly Capture: Google Cloud supplants Azure as Unilever cloud of choice
 
-- Source URL: https://www.computerweekly.com/news/366639143/Google-Cloud-supplants-Azure-as-Unilever-cloud-of-choice
+- Source URL: <https://www.computerweekly.com/news/366639143/Google-Cloud-supplants-Azure-as-Unilever-cloud-of-choice>
 - Publication date: 2026-02-17
 - Captured: 2026-04-25
 - Type: Third-party article capture (excerpt)

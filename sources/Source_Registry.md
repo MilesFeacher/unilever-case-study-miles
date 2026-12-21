@@ -29,7 +29,7 @@ Central registry of all source materials for the case study, with quality tier c
 
 | # | Source | Tier | Date | Speakers | Local File | Key Content |
 |---|--------|------|------|----------|------------|-------------|
-| 1 | Sam Kini – Global CIO at Unilever – Leading IT globally while prioritising sustainability | T1 | 2022-11-22 | Sam Kini; Hendrick Deckers | YouTube URL: https://www.youtube.com/watch?v=OdETG8ALFGo | Sustainability as performance driver; cloud migration; operating model simplification; application BMI; partner consolidation |
+| 1 | Sam Kini – Global CIO at Unilever – Leading IT globally while prioritising sustainability | T1 | 2022-11-22 | Sam Kini; Hendrick Deckers | YouTube URL: <https://www.youtube.com/watch?v=OdETG8ALFGo> | Sustainability as performance driver; cloud migration; operating model simplification; application BMI; partner consolidation |
 
 ---
 

@@ -13,7 +13,7 @@ This verification log was AI-assisted in drafting structure and language, with s
 - Scope limit: this log reflects checks run during the documented drafting window and may not cover later edits unless updated.
 - Evidence rule: only claims with traceable source support are treated as verified.
 - Blocker rule: any claim marked flagged or unresolved in [verification-debt.yaml](../verification-debt.yaml) remains non-publishable unless caveated or newly verified.
-- Cross-document control: this log should be used jointly with [case-study/01-Additional-Sources.md](01-Additional-Sources.md) and [case-study/02-Main-Case.md](02-Main-Case.md).
+- Cross-document control: this log should be used jointly with [case-study/01-Additional-Sources.md](../case-study/01-Additional-Sources.md) and [case-study/02-Main-Case.md](../case-study/02-Main-Case.md).
 
 ---
 
@@ -62,15 +62,15 @@ Any claim lacking traceable support was either:
 - Initial state: marked as not found.
 - Correction: verified in annual report text and status updated to verified.
 
-2. CMO transition date originally inferred from publication windows.
+1. CMO transition date originally inferred from publication windows.
 - Initial state: inferred from article dates.
 - Correction: replaced with exact annual report personnel dates.
 
-3. CEO timing wording risk (late 2025/early 2026).
+1. CEO timing wording risk (late 2025/early 2026).
 - Initial state: phrasing risked date inaccuracy.
 - Correction: claim flagged; exact appointment date left unresolved pending explicit appointment source.
 
-4. Agentic shopping language overstretch risk.
+1. Agentic shopping language overstretch risk.
 - Initial state: could be read as broad deployment proof.
 - Correction: reframed as strategy direction, not confirmed enterprise-wide execution.
 

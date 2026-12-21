@@ -1,6 +1,6 @@
 # Consumer Goods Technology Capture: Unilever to Work With Google Cloud on Five-Year AI, Data Partnership
 
-- Source URL: https://consumergoods.com/unilever-work-google-cloud-five-year-ai-data-partnership
+- Source URL: <https://consumergoods.com/unilever-work-google-cloud-five-year-ai-data-partnership>
 - Publication date: 2026-02-17
 - Captured: 2026-04-25
 - Type: Third-party article capture (excerpt)

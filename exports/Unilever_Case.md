@@ -10,10 +10,10 @@ This version is a full narrative draft intended for classroom use and discussion
 
 This narrative was developed with AI-assisted drafting and human-directed source validation.
 
-- Source-grounding rule: quantitative claims and quotes should map to cited sources in [case-study/01-Additional-Sources.md](01-Additional-Sources.md).
+- Source-grounding rule: quantitative claims and quotes should map to cited sources in [case-study/01-Additional-Sources.md](../case-study/01-Additional-Sources.md).
 - Verification rule: unsupported claims are excluded, and partially supported claims are explicitly caveated.
 - Interpretation limit: analytical framing in this case is instructional and should not be treated as evidence unless tied to a cited source.
-- Publication control: unresolved precision risks must be checked in [verification-debt.yaml](../verification-debt.yaml) and [case-study/04-Quality-Verification-Log.md](04-Quality-Verification-Log.md) before final publication.
+- Publication control: unresolved precision risks must be checked in [verification-debt.yaml](../verification-debt.yaml) and [case-study/04-Quality-Verification-Log.md](../case-study/04-Quality-Verification-Log.md) before final publication.
 
 ## Main Case Narrative
 

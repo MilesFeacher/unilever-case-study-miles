@@ -1,6 +1,6 @@
 # Financial Times Partner Content Capture: How data and AI can boost supply chain efficiency and sustainability
 
-- Source URL: https://www.ft.com/partnercontent/google-cloud/how-data-and-ai-can-boost-supply-chain-efficiency-and-sustainability.html
+- Source URL: <https://www.ft.com/partnercontent/google-cloud/how-data-and-ai-can-boost-supply-chain-efficiency-and-sustainability.html>
 - Publication date: 2024
 - Captured: 2026-04-25
 - Type: Third-party partner-content capture (excerpt)

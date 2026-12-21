@@ -335,11 +335,11 @@
 
 | Document | Date | Type | URL/Reference |
 |----------|------|------|----------------|
-| Top Takeaways: Unilever CEO Interview with JP Morgan | Dec 12, 2025 | Executive Interview | https://www.unilever.com/news/news-search/2025/top-takeaways-from-unilever-ceos-interview-with-jp-morgan/ |
-| WEF recognises business impact of Unilever's supply chain tech investments | Apr 2, 2026 | News/Press Release | https://www.unilever.com/news/news-search/2026/wef-recognises-business-impact-of-unilevers-supply-chain-tech-investments/ |
-| How Unilever's science is shaping the future of consumer goods | Apr 2, 2026 | Executive Perspective | https://www.unilever.com/news/news-search/2026/how-unilevers-science-is-shaping-the-future-of-consumer-goods/ |
-| Marketing in a changing world: relevance as a growth engine | Mar 24, 2026 | Executive Commentary | https://www.unilever.com/news/news-search/2026/marketing-in-a-changing-world-relevance-as-a-growth-engine/ |
-| How Unilever's marketing is connecting social to sales at speed | Oct 21, 2025 | Executive Perspective | https://www.unilever.com/news/news-search/2025/how-unilevers-marketing-is-connecting-social-to-sales-at-speed/ |
+| Top Takeaways: Unilever CEO Interview with JP Morgan | Dec 12, 2025 | Executive Interview | <https://www.unilever.com/news/news-search/2025/top-takeaways-from-unilever-ceos-interview-with-jp-morgan/> |
+| WEF recognises business impact of Unilever's supply chain tech investments | Apr 2, 2026 | News/Press Release | <https://www.unilever.com/news/news-search/2026/wef-recognises-business-impact-of-unilevers-supply-chain-tech-investments/> |
+| How Unilever's science is shaping the future of consumer goods | Apr 2, 2026 | Executive Perspective | <https://www.unilever.com/news/news-search/2026/how-unilevers-science-is-shaping-the-future-of-consumer-goods/> |
+| Marketing in a changing world: relevance as a growth engine | Mar 24, 2026 | Executive Commentary | <https://www.unilever.com/news/news-search/2026/marketing-in-a-changing-world-relevance-as-a-growth-engine/> |
+| How Unilever's marketing is connecting social to sales at speed | Oct 21, 2025 | Executive Perspective | <https://www.unilever.com/news/news-search/2025/how-unilevers-marketing-is-connecting-social-to-sales-at-speed/> |
 | Q4 2025 Earnings Call Transcript | Feb 13, 2026 | Transcript | `sources/financial/q4-2025-video-transcript.pdf` |
 | Unilever Annual Report and Accounts 2025 | Nov 21, 2025 | Annual Report (Primary) | `sources/financial/unilever-annual-report-and-accounts-2025.pdf` |
 
